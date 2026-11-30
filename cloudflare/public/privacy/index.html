@@ -18,12 +18,12 @@
 <header class="site-head"><a class="brand" href="/" aria-label="braws home"><img src="/icon.png" alt="" width="40" height="40">braws</a></header>
 <main id="main">
 <h1>Privacy policy</h1>
-<p class="meta">Last updated: November 29, 2026 · Última actualización: 29 de noviembre de 2026</p>
+<p class="meta">Last updated: November 29, 2026 (one account with Apple and Google) · Última actualización: 29 de noviembre de 2026 (una cuenta con Apple y Google)</p>
 <ul class="lang"><li><a href="#en">English</a></li><li><a href="#es">Español</a></li></ul>
 
 <section id="en">
 <h2>Privacy policy</h2>
-<div class="tldr"><strong>In short:</strong> braws is a small app for friends, built around a pet, for people aged 16 and over. You sign in only with Apple (Google on Android), and they never give us your email, your name or a password. What is private to you stays on your phone and in your own private backup (iCloud, or Google on Android), which we cannot read. Only what you share with your friends is stored on our server, and only your accepted friends see it. No ads, no analytics, no tracking, no push notifications, and we never sell your data. You can delete your account inside the app at any time, and it is erased from our server straight away.</div>
+<div class="tldr"><strong>In short:</strong> braws is a small app for friends, built around a pet, for people aged 16 and over. You sign in with Apple or Google, on iPhone and on Android. We never store your email, your name or a password: we keep only an encrypted fingerprint of your verified email so that Apple and Google lead to the same account. What is private to you stays on your phone and in your own private backup (iCloud, or Google on Android), which we cannot read. Only what you share with your friends is stored on our server, and only your accepted friends see it. No ads, no analytics, no tracking, no push notifications, and we never sell your data. You can delete your account inside the app at any time, and it is erased from our server straight away.</div>
 
 <h3>1. Who is responsible</h3>
 <p>The controller of your personal data is <strong>Guillermo C. Chedraui Sotomayor (braws)</strong>, the developer of braws. For anything about privacy, write to <a href="mailto:privacy@braws.app">privacy@braws.app</a>. A person reads every message.</p>
@@ -32,7 +32,7 @@
 <p>braws is only for people aged <strong>16 or older</strong>. When you create an account, the app asks for your month and year of birth. That date is checked on your phone only: it is never sent to us or stored anywhere. If you are under 16, the app does not create the account and remembers that on your phone. See section 13.</p>
 
 <h3>3. How you sign in</h3>
-<p>Anyone aged 16 or older can join braws. You sign in only with <strong>Sign in with Apple</strong> (on Android, <strong>Sign in with Google</strong>). From Apple or Google we receive just an anonymous user identifier that is unique to braws: never your email address, your name, your phone number or a password, and braws has no email-and-password login. When you sign up, you tell us what your pet should call you: that is your display name, which your friends see. You also get a username (handle) so your friends can add you. An invite link or code from a friend is optional; if you use one, that friend becomes your first braw.</p>
+<p>Anyone aged 16 or older can join braws. You sign in with <strong>Sign in with Apple</strong> or <strong>Sign in with Google</strong>, on iPhone and on Android (on Android, Apple's sign-in opens Apple's own page in your browser). From Apple or Google we receive an anonymous user identifier that is unique to braws and, if they say it is verified, your email address. We never store that email: our server turns it into a one-way fingerprint (a keyed HMAC) and keeps only that, so that if you sign in with the other provider using the same email, you land in the same account instead of a new one. Apple's "Hide My Email" addresses never match a Google address; for that you can link the other method yourself in Settings, under ways to sign in. We never receive your name, your phone number or a password, and braws has no email-and-password login. When you sign up, you tell us what your pet should call you: that is your display name, which your friends see. You also get a username (handle) so your friends can add you. An invite link or code from a friend is optional; if you use one, that friend becomes your first braw.</p>
 
 <h3>4. Where your data lives</h3>
 <p>braws keeps your data in three places:</p>
@@ -40,14 +40,14 @@
 <tr><th>Place</th><th>What is there</th><th>Who can read it</th></tr>
 <tr><td><strong>Your phone</strong> (inside the app)</td><td>Everything you create: your pet, room and items, your daily care tasks, coins, streak and the days you cared for your pet, your habits and checklist, moods, notes, photos, voice notes, answers, settings, and your local copy of what you share.</td><td>Only you. We cannot access it.</td></tr>
 <tr><td><strong>Your private iCloud Drive</strong> (container iCloud.com.braw.app, if iCloud is on)</td><td>A backup of the data above, so you can get it back on a new phone.</td><td>Only you, through your Apple account. It is stored by Apple under your iCloud terms. We cannot read it.</td></tr>
-<tr><td><strong>Your private Google Drive space</strong> (Android only, if you choose it in Settings)</td><td>A copy of the data above in the hidden braws app folder of your own Google Drive, so you can get it back on a new phone. Off by default: braws keeps your things only on this phone unless you pick Google Drive.</td><td>Only you, through your Google account. It is stored by Google under your Google terms. braws asks only for access to its own app folder, cannot see the rest of your Drive, and we never receive this copy.</td></tr>
+<tr><td><strong>Your private Google Drive space</strong> (on Android or iPhone, if you choose it in Settings; on iPhone it can be on together with iCloud)</td><td>A copy of the data above in the hidden braws app folder of your own Google Drive, so you can get it back on a new phone. Off by default: braws keeps your things only on this phone unless you pick Google Drive.</td><td>Only you, through your Google account. It is stored by Google under your Google terms. braws asks only for access to its own app folder, cannot see the rest of your Drive, and we never receive this copy.</td></tr>
 <tr><td><strong>Your Android backup</strong> (Android only, if backup is on)</td><td>Android's own backup of the data above, kept in your Google account and encrypted by your phone. Your sign-in session is left out.</td><td>Only you, through your Google account. We cannot read it.</td></tr>
 <tr><td><strong>Our server</strong> (a Cloudflare Worker and D1 database run by Cloudflare, Inc., USA)</td><td>Only the social part (see section 5).</td><td>You, the friends you accepted (and, for profile and room, friends of your friends), and us for running and moderating the service.</td></tr>
 </table></div>
 
 <h3>5. What our server stores</h3>
 <ul>
-<li><strong>Account:</strong> the Apple (or Google) identifier for braws, your username, display name, the invite code if you used one, the version and date of the terms you accepted, and the dates your account was created and last used.</li>
+<li><strong>Account:</strong> the Apple and/or Google identifiers for braws linked to your account, the one-way fingerprint of your verified email, your username, display name, the invite code if you used one, the version and date of the terms you accepted, and the dates your account was created and last used.</li>
 <li><strong>Profile and world:</strong> the profile photo, bio, pet and room you choose to show.</li>
 <li><strong>What you share with friends:</strong> stamps, wall posts, comments, reactions, gifts, plans and invitations, including any photos or voice notes inside them.</li>
 <li><strong>Your circle:</strong> your friend list, friend requests, the invitations you sent, and who you blocked.</li>
@@ -57,7 +57,7 @@
 <li><strong>Website cookie:</strong> <code>braws_lang</code>: remembers the language you chose on braws.app; 1 year; strictly necessary; no tracking. It is the only cookie braws.app sets.</li>
 <li><strong>Crash reports:</strong> when the app crashes or hits an error, it sends a report to Sentry: the type of error, where in the app's code it happened, and the phone model, system version and app version. Reports do not include your account, name, IP address, email, what you wrote or screenshots, and they are not linked to you.</li>
 </ul>
-<p>We do not store your birth date, precise GPS location, contacts, email, phone number or payment details.</p>
+<p>We do not store your birth date, precise GPS location, contacts, email address (only its one-way fingerprint), phone number or payment details.</p>
 
 <h3>6. Who sees what</h3>
 <ul>
@@ -142,7 +142,7 @@
 <li>All traffic between the app and our server is encrypted (HTTPS).</li>
 <li>Your sign-in session is kept in the phone's secure storage (the iPhone Keychain or the Android Keystore), not in plain app storage.</li>
 <li>The server only shows content to the people allowed to see it, and checks this on every request.</li>
-<li>We collect as little as possible: no email, no password, no birth date, no precise location.</li>
+<li>We collect as little as possible: no email (only a one-way fingerprint of it), no password, no birth date, no precise location.</li>
 <li>Rate limits and moderation tools help stop spam and abuse.</li>
 <li>Only the developer can access the server, with protected credentials.</li>
 </ul>
@@ -159,7 +159,7 @@
 <section id="es" lang="es">
 <h2>Política de privacidad</h2>
 <p class="meta">Última actualización: 29 de noviembre de 2026</p>
-<div class="tldr"><strong>En resumen:</strong> braws es una app pequeña para amigos de 16 años o más, con una mascota en el centro. Entras solo con Apple (con Google en Android) y ellos nunca nos dan tu correo, tu nombre ni una contraseña. Lo que es privado se queda en tu teléfono y en tu propio respaldo privado (iCloud, o Google en Android), que no podemos leer. Solo lo que compartes con tus amigos se guarda en nuestro servidor, y solo lo ven tus amigos aceptados. Sin anuncios, sin analítica, sin rastreo, sin notificaciones push y nunca vendemos tus datos. Puedes borrar tu cuenta en la app cuando quieras y se elimina de nuestro servidor al instante.</div>
+<div class="tldr"><strong>En resumen:</strong> braws es una app pequeña para amigos de 16 años o más, con una mascota en el centro. Entras con Apple o con Google, en iPhone y en Android. Nunca guardamos tu correo, tu nombre ni una contraseña: solo una huella cifrada de tu correo verificado para que Apple y Google te lleven a la misma cuenta. Lo que es privado se queda en tu teléfono y en tu propio respaldo privado (iCloud, o Google en Android), que no podemos leer. Solo lo que compartes con tus amigos se guarda en nuestro servidor, y solo lo ven tus amigos aceptados. Sin anuncios, sin analítica, sin rastreo, sin notificaciones push y nunca vendemos tus datos. Puedes borrar tu cuenta en la app cuando quieras y se elimina de nuestro servidor al instante.</div>
 
 <h3>1. Quién es responsable</h3>
 <p>El responsable del tratamiento de tus datos personales es <strong>Guillermo C. Chedraui Sotomayor (braws)</strong>, desarrollador de braws. Para cualquier tema de privacidad, escribe a <a href="mailto:privacy@braws.app">privacy@braws.app</a>. Una persona lee cada mensaje.</p>
@@ -168,7 +168,7 @@
 <p>braws es solo para personas de <strong>16 años o más</strong>. Al crear tu cuenta, la app te pide el mes y el año de nacimiento. Esa fecha se revisa solo en tu teléfono: nunca se nos envía ni se guarda en ningún lado. Si tienes menos de 16, la app no crea la cuenta y lo recuerda en tu teléfono. Mira la sección 13.</p>
 
 <h3>3. Cómo entras</h3>
-<p>Cualquier persona de 16 años o más puede entrar a braws. Entras solo con <strong>Iniciar sesión con Apple</strong> (en Android, <strong>Iniciar sesión con Google</strong>). De Apple o de Google recibimos únicamente un identificador anónimo, exclusivo para braws: nunca tu correo, tu nombre, tu número de teléfono ni una contraseña, y braws no tiene inicio de sesión con correo y contraseña. Al registrarte nos dices cómo quieres que te llame tu mascota: ese es tu nombre visible, que ven tus amigos. También recibes un usuario para que tus amigos te agreguen. El enlace o código de invitación de un amigo es opcional; si lo usas, ese amigo queda como tu primer braw.</p>
+<p>Cualquier persona de 16 años o más puede entrar a braws. Entras con <strong>Iniciar sesión con Apple</strong> o con <strong>Iniciar sesión con Google</strong>, en iPhone y en Android (en Android, el de Apple abre la página de Apple en tu navegador). De Apple o de Google recibimos un identificador anónimo, exclusivo para braws, y, si ellos dicen que está verificado, tu correo. Ese correo nunca se guarda: nuestro servidor lo convierte en una huella de un solo sentido (un HMAC con llave) y guarda solo eso, para que si entras con el otro proveedor y el mismo correo llegues a la misma cuenta y no a una nueva. Los correos de "Ocultar mi correo" de Apple nunca coinciden con uno de Google; para eso puedes vincular el otro método tú mismo en Ajustes, en formas de entrar. Nunca recibimos tu nombre, tu número de teléfono ni una contraseña, y braws no tiene inicio de sesión con correo y contraseña. Al registrarte nos dices cómo quieres que te llame tu mascota: ese es tu nombre visible, que ven tus amigos. También recibes un usuario para que tus amigos te agreguen. El enlace o código de invitación de un amigo es opcional; si lo usas, ese amigo queda como tu primer braw.</p>
 
 <h3>4. Dónde viven tus datos</h3>
 <p>braws guarda tus datos en tres lugares:</p>
@@ -176,14 +176,14 @@
 <tr><th>Lugar</th><th>Qué hay</th><th>Quién puede leerlo</th></tr>
 <tr><td><strong>Tu teléfono</strong> (dentro de la app)</td><td>Todo lo que creas: tu mascota, tu cuarto y tus cosas, tus tareas del día, monedas, racha y los días que cuidaste a tu mascota, tus hábitos y checklist, ánimos, notas, fotos, notas de voz, respuestas, ajustes y tu copia local de lo que compartes.</td><td>Solo tú. Nosotros no tenemos acceso.</td></tr>
 <tr><td><strong>Tu iCloud Drive privado</strong> (contenedor iCloud.com.braw.app, si iCloud está activado)</td><td>Un respaldo de lo anterior, para recuperarlo en un teléfono nuevo.</td><td>Solo tú, con tu cuenta de Apple. Lo guarda Apple según tus condiciones de iCloud. Nosotros no podemos leerlo.</td></tr>
-<tr><td><strong>Tu espacio privado en Google Drive</strong> (solo Android, si lo eliges en ajustes)</td><td>Una copia de lo anterior en la carpeta oculta de braws en tu propio Google Drive, para recuperarla en un teléfono nuevo. Viene apagado: braws guarda tus cosas solo en este teléfono a menos que elijas Google Drive.</td><td>Solo tú, con tu cuenta de Google. Lo guarda Google según tus condiciones de Google. braws solo pide acceso a su propia carpeta, no ve el resto de tu Drive, y nosotros nunca recibimos esa copia.</td></tr>
+<tr><td><strong>Tu espacio privado en Google Drive</strong> (en Android o iPhone, si lo eliges en ajustes; en iPhone puede ir junto con iCloud)</td><td>Una copia de lo anterior en la carpeta oculta de braws en tu propio Google Drive, para recuperarla en un teléfono nuevo. Viene apagado: braws guarda tus cosas solo en este teléfono a menos que elijas Google Drive.</td><td>Solo tú, con tu cuenta de Google. Lo guarda Google según tus condiciones de Google. braws solo pide acceso a su propia carpeta, no ve el resto de tu Drive, y nosotros nunca recibimos esa copia.</td></tr>
 <tr><td><strong>Tu respaldo de Android</strong> (solo en Android, si el respaldo está activado)</td><td>La copia de seguridad del propio Android de lo anterior, guardada en tu cuenta de Google y cifrada por tu teléfono. Tu sesión no se incluye.</td><td>Solo tú, con tu cuenta de Google. Nosotros no podemos leerla.</td></tr>
 <tr><td><strong>Nuestro servidor</strong> (un Worker y una base de datos D1 de Cloudflare, Inc., EE. UU.)</td><td>Solo la parte social (mira la sección 5).</td><td>Tú, los amigos que aceptaste (y, para el perfil y el cuarto, amigos de tus amigos), y nosotros para operar y moderar el servicio.</td></tr>
 </table></div>
 
 <h3>5. Qué guarda nuestro servidor</h3>
 <ul>
-<li><strong>Cuenta:</strong> el identificador de Apple (o de Google) para braws, tu usuario, tu nombre visible, el código de invitación si usaste uno, la versión y la fecha de los términos que aceptaste, y las fechas de creación y último uso de la cuenta.</li>
+<li><strong>Cuenta:</strong> los identificadores de Apple y/o Google para braws vinculados a tu cuenta, la huella de un solo sentido de tu correo verificado, tu usuario, tu nombre visible, el código de invitación si usaste uno, la versión y la fecha de los términos que aceptaste, y las fechas de creación y último uso de la cuenta.</li>
 <li><strong>Perfil y mundo:</strong> la foto de perfil, la bio, la mascota y el cuarto que decides mostrar.</li>
 <li><strong>Lo que compartes con amigos:</strong> stamps, publicaciones del muro, comentarios, reacciones, regalos, planes e invitaciones, incluidas las fotos o notas de voz que lleven.</li>
 <li><strong>Tu círculo:</strong> tu lista de amigos, las solicitudes, las invitaciones que mandaste y a quién bloqueaste.</li>
@@ -193,7 +193,7 @@
 <li><strong>Cookie del sitio web:</strong> <code>braws_lang</code>: recuerda el idioma que elegiste en braws.app; 1 año; estrictamente necesaria; sin rastreo. Es la única cookie que pone braws.app.</li>
 <li><strong>Reportes de fallos:</strong> cuando el app se cierra o tiene un error, manda un reporte a Sentry: el tipo de error, en qué parte del código del app pasó, y el modelo del teléfono, la versión del sistema y la del app. Los reportes no incluyen tu cuenta, tu nombre, tu dirección IP, tu correo, lo que escribiste ni capturas de pantalla, y no se vinculan contigo.</li>
 </ul>
-<p>No guardamos tu fecha de nacimiento, tu ubicación GPS precisa, tus contactos, tu correo, tu teléfono ni datos de pago.</p>
+<p>No guardamos tu fecha de nacimiento, tu ubicación GPS precisa, tus contactos, tu correo (solo su huella de un solo sentido), tu teléfono ni datos de pago.</p>
 
 <h3>6. Quién ve qué</h3>
 <ul>
@@ -278,7 +278,7 @@
 <li>Todo el tráfico entre la app y nuestro servidor va cifrado (HTTPS).</li>
 <li>Tu sesión se guarda en el almacenamiento seguro del teléfono (el Llavero del iPhone o el Keystore de Android), no en el almacenamiento normal de la app.</li>
 <li>El servidor solo muestra el contenido a quienes pueden verlo, y lo comprueba en cada solicitud.</li>
-<li>Recogemos lo menos posible: sin correo, sin contraseña, sin fecha de nacimiento, sin ubicación precisa.</li>
+<li>Recogemos lo menos posible: sin correo (solo una huella de un solo sentido), sin contraseña, sin fecha de nacimiento, sin ubicación precisa.</li>
 <li>Los límites de uso y las herramientas de moderación ayudan a frenar el spam y el abuso.</li>
 <li>Solo el desarrollador puede acceder al servidor, con credenciales protegidas.</li>
 </ul>
